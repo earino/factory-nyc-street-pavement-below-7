@@ -1,0 +1,23 @@
+{
+  "publisher-terms.snapshot": {
+    "url": "https://cityofnewyork.github.io/opendatatsm/LocalLaw11of2012.html",
+    "bytes": 20243,
+    "sha256": "bf5cd36fc3c55fa13a54cd52305e282f761e13f3623ec5bb709d9d078563b8e7",
+    "retrieved_at_unix": 1797006335.6187236,
+    "transport_attempts": 1
+  },
+  "publisher-documentation.snapshot": {
+    "url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+    "bytes": 571342,
+    "sha256": "f9187371b64f6eca21f684411876d2eec73d982712f224c33c001671465dba7f",
+    "retrieved_at_unix": 1797006340.3464937,
+    "transport_attempts": 1
+  },
+  "nyc_street_pavement_ratings.csv": {
+    "url": "https://data.cityofnewyork.us/api/v3/views/6yyb-pb25/export.csv?accessType=DOWNLOAD",
+    "bytes": 137162023,
+    "sha256": "e4ee606194c38c44b125881de0c4705d09f419f619882e9beb5d7076d68d384c",
+    "retrieved_at_unix": 1797006390.0261874,
+    "transport_attempts": 1
+  }
+}

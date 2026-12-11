@@ -1,0 +1,171 @@
+{
+  "checks": [
+    {
+      "check": "download",
+      "observed": "file nyc_street_pavement_ratings.csv, bytes 137162023, sha256 e4ee606194c38c44b125881de0c4705d09f419f619882e9beb5d7076d68d384c",
+      "expected": "nonempty CSV from the declared Socrata export URL",
+      "passed": true
+    },
+    {
+      "check": "source_headers",
+      "observed": "[\"the_geom\", \"OFTCode\", \"BoroughName\", \"OnStreetName\", \"FromStreetName\", \"ToStreetName\", \"IsMultiPass\", \"Direction\", \"Road_Type\", \"SystemRating\", \"NonRatingReason\", \"InspectionTime\", \"LocationGeometry.STLength\"]",
+      "expected": "required names for OFT code, inspection time, SystemRating, NonRatingReason, borough, road class, direction, multipass flag and a segment length column",
+      "passed": true
+    },
+    {
+      "check": "segment_length_unit",
+      "observed": "geometry-to-stored ratio median 0.9998587538797168 from 3000 sampled rows; applied multiplier 1.0",
+      "expected": "stored length expressed in feet, derived from a bounded sample of the same rows against the published line geometry in the geographic frame",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "source_coverage",
+      "observed": "rows scanned 535080, unparsed dates 0, earliest 2006-10-20 00:00:00, latest 2026-11-25 00:00:00",
+      "expected": "positive row count whose inspection dates span the 2018 through 2020 decision years",
+      "passed": true
+    },
+    {
+      "check": "source_categorical_missingness",
+      "observed": "blank Road_Type 489337 of 535080, blank Direction 489337 of 535080",
+      "expected": "publisher reports 485734 null Road_Type rows in the 531382-row table, so blank road class must exist; missing values are preserved, never filled as zero",
+      "passed": true
+    },
+    {
+      "check": "included_rating_scale",
+      "observed": "minimum 1.61, maximum 10.0, out-of-scale rows dropped 73970",
+      "expected": "included SystemRating values lie within the publisher 1.00 to 10.00 composite scale",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "target_threshold_unit",
+      "observed": "threshold 7.0 compared against a 1.00 to 10.00 rating frame",
+      "expected": "the 7.00 target threshold lies inside the published rating scale",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "inspection_key_collapse",
+      "observed": "keys with multiple pass-level rows 23924, keys with conflicting ratings 10913, rows collapsed 25725, remaining duplicate keys 0",
+      "expected": "one deterministic row per OFT code and inspection date, keeping the lowest SystemRating for the key",
+      "passed": true
+    },
+    {
+      "check": "nonrating_reason_exclusion",
+      "observed": "nonblank NonRatingReason rows dropped 74310, nonblank rows remaining 0",
+      "expected": "rows carrying a NonRatingReason are not rated observations and are excluded from the frozen population",
+      "passed": true
+    },
+    {
+      "check": "first_rating_floor",
+      "observed": "minimum 8.0; maximum 10.0",
+      "expected": "decision-inspection rating at least 8.00 on the 1.00 to 10.00 scale",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "followup_window",
+      "observed": "minimum 30.0; maximum 730.0",
+      "expected": "immediate next valid inspection between 30 and 730 days after the decision inspection; segments without one are excluded, never labelled negative",
+      "passed": true
+    },
+    {
+      "check": "target_definition",
+      "observed": "mismatches 0, distinct values [0, 1]",
+      "expected": "target is 1 exactly when the follow-up SystemRating is below 7.00 and is otherwise 0",
+      "passed": true
+    },
+    {
+      "check": "categorical_domains",
+      "observed": "borough values [\"Bronx\", \"Brooklyn\", \"Manhattan\", \"Queens\", \"Staten Island\"], road values [\"\", \"Main\", \"Service\", \"UnderPass\"], direction values [\"East\", \"North\", \"South\", \"West\"], unparseable multipass values 0, present values left without an integer code 0",
+      "expected": "borough limited to the five published names, road class limited to Main, Service, OverPass and UnderPass, and every present categorical value retains a code while blank values stay empty",
+      "passed": true
+    },
+    {
+      "check": "segment_length_values",
+      "observed": "nonmissing 28143 of 28143, exact zeros 0, negatives 0, range minimum 9.07; maximum 6528.61",
+      "expected": "positive feet when recorded and empty when the source length is blank; zero is never used as a missing sentinel and missing values are never imputed",
+      "passed": true,
+      "kind": "unit"
+    },
+    {
+      "check": "feature_present_first_rating",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_boroughname",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_segment_length_ft",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_road_type",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_direction",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_ismultipass",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "feature_present_decision_month",
+      "observed": "nonmissing 28143 of 28143",
+      "expected": "the declared column carries at least one real observed value; blanks remain empty rather than zero",
+      "passed": true
+    },
+    {
+      "check": "identifier_uniqueness",
+      "observed": "blank OFT codes 0, duplicated OFT codes 0, rows 28143",
+      "expected": "a nonblank stable OFT code appears at most once across the whole constructed cohort",
+      "passed": true
+    },
+    {
+      "check": "split_population",
+      "observed": "train: rows 17756, positives 2128, span 2018-02-05 to 2018-12-31 | eval: rows 4712, positives 518, span 2019-01-02 to 2019-12-31 | holdout: rows 3853, positives 400, span 2020-01-02 to 2020-12-30",
+      "expected": "each fixed half-open window is nonempty, contains at least one positive event, and every row falls inside its own window",
+      "passed": true
+    },
+    {
+      "check": "output_schema",
+      "observed": "columns [\"oftcode\", \"decision_date\", \"first_rating\", \"boroughname\", \"segment_length_ft\", \"road_type\", \"direction\", \"ismultipass\", \"decision_month\", \"target\"]",
+      "expected": "identical ordered columns in all three CSVs with the last header exactly equal to the declared target name",
+      "passed": true
+    },
+    {
+      "check": "cross_split_identifier",
+      "observed": "duplicated identifiers across the three files 0",
+      "expected": "no identifier is shared by train, eval and holdout",
+      "passed": true
+    },
+    {
+      "check": "written_files",
+      "observed": "/output/extract/public/train.csv: bytes 1039488, rows 17756 | /output/extract/public/eval.csv: bytes 275262, rows 4712 | /output/extract/private/holdout.csv: bytes 226298, rows 3853",
+      "expected": "public/train.csv, public/eval.csv and private/holdout.csv each exist as a nonempty CSV",
+      "passed": true
+    },
+    {
+      "check": "reloaded_output",
+      "observed": "train: non-numeric non-identifier columns [], nonbinary target rows 0, date key 20180205 to 20181231, month agrees with date key True | eval: non-numeric non-identifier columns [], nonbinary target rows 0, date key 20190102 to 20191231, month agrees with date key True | holdout: non-numeric non-identifier columns [], nonbinary target rows 0, date key 20200102 to 20201230, month agrees with date key True",
+      "expected": "after the CSV round trip every feature, the time key and the target load as numeric dtypes, the integer calendar key stays inside 2018 through 2020, the target stays binary and the shipped month equals the month of the shipped date key",
+      "passed": true
+    }
+  ]
+}

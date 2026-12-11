@@ -1,0 +1,131 @@
+{
+  "construction": {
+    "access_recipe": "Download the Socrata CSV export from https://data.cityofnewyork.us/api/v3/views/6yyb-pb25/export.csv?accessType=DOWNLOAD. Read with pandas using dtype={'oftcode': str}; parse 'inspection' as a date and coerce 'systemrating' to numeric. Drop rows with non-null 'nonratingreason' or 'systemrating' outside 1.00-10.00. Deduplicate on oftcode + inspection. Sort by oftcode, inspection. For each oftcode, take the first valid inspection on or after 2018-01-01 as the decision row; require first_rating >= 8.00. Find that segment's first valid later inspection 30-730 days after the decision date; drop the segment if none. Set target = 1 if next_rating < 7.00 else 0. Keep only one row per oftcode and assign split by decision_date: 2018=train, 2019=eval, 2020=holdout.",
+    "expected_size": "Observed 531,382 inspection rows and 103,738 distinct OFT codes (2006-10-20 to 2026-10-31). After the first-inspection, Good-only, and follow-up-window filters, estimated 30,000-50,000 independent segment rows; record exact counts before modeling.",
+    "format": "CSV; one row per OFT code with decision_date, first_rating, boroughname, segment_length_ft, road_type, direction, ismultipass, decision_month, next_date, next_rating, target, and split.",
+    "source_examples": "SystemRating values observed: 8.62, 9.03, 8.25. Road_Type domains: Main, Service, OverPass, UnderPass, with 485,734 nulls. Borough counts: Bronx 74,424; Brooklyn 137,339; Manhattan 48,384; Queens 198,935; Staten Island 72,240."
+  },
+  "dataset_id": "nyc-street-pavement-below-7",
+  "evidence": [
+    {
+      "claim": "The dataset is a segment-level street pavement rating table.",
+      "quote": "Each row is a Street Pavement Rating",
+      "url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25"
+    },
+    {
+      "claim": "SystemRating is the numeric 1-10 pavement score.",
+      "quote": "The numeric value of the Street Assessment rating on a scale of 1.00-10",
+      "url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25"
+    },
+    {
+      "claim": "The API reports 531,382 inspection rows and 103,738 distinct OFT codes.",
+      "quote": "\"count\":\"531382\",\"count_distinct_oftcode\":\"103738\"",
+      "url": "https://data.cityofnewyork.us/resource/6yyb-pb25.json?$select=min(inspection),max(inspection),count(*),count(distinct%20oftcode)"
+    },
+    {
+      "claim": "Inspections span 2006-10-20 to 2026-10-31.",
+      "quote": "\"min_inspection\":\"2006-10-20T00:00:00.000\",\"max_inspection\":\"2026-10-31T00:00:00.000\"",
+      "url": "https://data.cityofnewyork.us/resource/6yyb-pb25.json?$select=min(inspection),max(inspection),count(*),count(distinct%20oftcode)"
+    },
+    {
+      "claim": "NYC Open Data states that there are no restrictions on use.",
+      "quote": "There are no restrictions on the use of Open Data.",
+      "url": "https://www.nyc.gov/opendata/get-started/FAQs"
+    },
+    {
+      "claim": "The local law requires public data sets to be available without registration, licence, or use restrictions.",
+      "quote": "Such public data sets shall be made available without any registration requirement, license requirement or restrictions on their use",
+      "url": "https://cityofnewyork.github.io/opendatatsm/LocalLaw11of2012.html"
+    },
+    {
+      "claim": "The publisher defines Poor as ratings 1 to 3.",
+      "quote": "Poor (%) - ratings of 1 to 3.",
+      "url": "https://www.nyc.gov/html/dot/downloads/pdf/street-pavement-rating-metadata.pdf"
+    },
+    {
+      "claim": "The null Road_Type group contains 485,734 rows.",
+      "quote": "{\"count\":\"485734\"}",
+      "url": "https://data.cityofnewyork.us/resource/6yyb-pb25.json?$select=road_type,count(*)&$group=road_type"
+    }
+  ],
+  "limitations": [
+    "Current-vintage snapshot: historical inspection rows may have been revised or removed, and the first inspection after 2018-01-01 is a publication-window choice, not proof of the agency's original first inspection or historical operational availability.",
+    "Road_Type and Direction are null for 485,734 of 531,382 rows; they are weak descriptors and require explicit missing indicators.",
+    "SystemRating is an inspector-assigned composite on a 1-10 scale; a decline below 7.00 can reflect measurement error, segment redefinition, or changed rating practice rather than physical deterioration.",
+    "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated, so independence is approximate.",
+    "The follow-up is the first valid inspection 30-730 days later; the interval varies by segment and may select for inspection cycles, and segments without such a follow-up are excluded rather than treated as negatives.",
+    "The dataset covers only street segments assessed by NYC DOT, not all New York City streets; no causal claim is made.",
+    "NYC Open Data does not require attribution and the city retains ownership; the upstream data are not CC0, and any CC0 dedication applies only to this task's derived contribution."
+  ],
+  "reason": "NYC DOT's Street Pavement Ratings is a directly downloadable, field-documented, segment-level dataset with over 100,000 independent street segments and a statutory no-restriction reuse basis. A one-row-per-segment cohort with fixed 2018-2020 chronological splits supports a forward absolute-threshold pavement-deterioration target without using the follow-up inspection as an input.",
+  "source": {
+    "attribution": "Street Pavement Ratings, New York City Department of Transportation, NYC Open Data",
+    "citation": "",
+    "documentation_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+    "license": "NYC Open Data Terms of Use / NYC Administrative Code \u00a7 23-502(d) \u2014 no registration, licence, or use restrictions",
+    "publisher": "New York City Department of Transportation (NYC DOT), published on NYC Open Data",
+    "redistribution": true,
+    "terms_excerpt": "Such public data sets shall be made available without any registration requirement, license requirement or restrictions on their use",
+    "terms_url": "https://cityofnewyork.github.io/opendatatsm/LocalLaw11of2012.html",
+    "urls": [
+      "https://data.cityofnewyork.us/api/v3/views/6yyb-pb25/export.csv?accessType=DOWNLOAD"
+    ]
+  },
+  "task": {
+    "decision_user": "NYC DOT pavement-management engineer or capital-planning analyst deciding which good-rated street segments to inspect or treat preventively.",
+    "features": [
+      {
+        "availability": "SystemRating recorded at the decision inspection.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "SystemRating at the decision inspection; eligible values are 8.00 to 10.00.",
+        "name": "first_rating"
+      },
+      {
+        "availability": "Static borough attribute recorded on the decision inspection record; shipped as a documented integer borough code so the frozen numeric evaluation harness can consume it.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code for the New York City borough of the street segment: 1 Bronx, 2 Brooklyn, 3 Manhattan, 4 Queens, 5 Staten Island; empty when the source value is missing. The code is a lossless representation of the publisher borough name.",
+        "name": "boroughname"
+      },
+      {
+        "availability": "Current snapshot provides a segment length field or LineString geometry; geometry-to-feet conversion is assumed when the length field is absent.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Length of the street block in feet, taken from a source segment length field when present or from LocationGeometry.STLength; may be missing.",
+        "name": "segment_length_ft"
+      },
+      {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer road-class code.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code for the road classification: 1 Main, 2 Service, 3 OverPass, 4 UnderPass; empty when the source value is missing.",
+        "name": "road_type"
+      },
+      {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer code mapped from the sorted distinct direction strings of the constructed cohort.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code assigned to the compass direction of the street segment from the sorted distinct direction strings observed in the constructed cohort; empty when the source value is missing.",
+        "name": "direction"
+      },
+      {
+        "availability": "Static flag present but often null; missing values are preserved as empty, never as zero.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Flag that the OFT location has multiple road-type or direction combinations; normalized to 1 or 0 when populated.",
+        "name": "ismultipass"
+      },
+      {
+        "availability": "Derived from the decision inspection date and known at the prediction instant.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Calendar month number 1 to 12 of the decision inspection, computed from the stored decision date.",
+        "name": "decision_month"
+      }
+    ],
+    "outcome_horizon": "First valid follow-up inspection at least 30 days and at most 730 days after the decision inspection.",
+    "population": "OFT street segments with a valid SystemRating between 1.00 and 10.00 at their first valid inspection on or after 2018-01-01, that first rating at least 8.00, no NonRatingReason, and an immediate next valid inspection 30 to 730 days later; one row per OFT code.",
+    "prediction_time": "At the decision inspection date stored as decision_date, before the follow-up inspection.",
+    "question": "Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?",
+    "simple_references": "Persistence (predict no decline below 7.00), majority (predict 0), borough base rates computed only from training labels, and a first-rating-only threshold rule.",
+    "split_policy": "Fixed chronological boundaries by decision date: train 2018-01-01 through 2018-12-31; eval 2019-01-01 through 2019-12-31; holdout 2020-01-01 through 2020-12-31. Drop decision dates outside these windows. No embargo: each OFT code appears once and the follow-up inspection is used only to compute the label, never as an input row.",
+    "target": "1 if the first valid follow-up inspection's SystemRating is below 7.00; otherwise 0.",
+    "usefulness": "Predicts which currently good segments will fall below 7.00 at the next inspection, supporting preventive resurfacing and inspection targeting. The target is an absolute future score, not a copy of the current rating. No causal claim is made."
+  },
+  "title": "Below-7 pavement-rating deterioration on New York City street segments at the next inspection",
+  "verdict": "ready"
+}

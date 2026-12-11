@@ -1,0 +1,46 @@
+{
+  "name": "nyc-street-pavement-below-7",
+  "description": "Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?",
+  "target": "target",
+  "positive_label": 1,
+  "id_columns": [
+    "oftcode"
+  ],
+  "columns": [
+    "oftcode",
+    "decision_date",
+    "first_rating",
+    "boroughname",
+    "segment_length_ft",
+    "road_type",
+    "direction",
+    "ismultipass",
+    "decision_month",
+    "target"
+  ],
+  "rows": {
+    "train": 17756,
+    "eval": 4712,
+    "holdout": 3853
+  },
+  "positive_rate": {
+    "train": 0.11984681234512277,
+    "eval": 0.1099320882852292,
+    "holdout": 0.10381520892810797
+  },
+  "split": {
+    "eval": {
+      "end": "2020-01-01T00:00:00.000",
+      "start": "2019-01-01T00:00:00.000"
+    },
+    "holdout": {
+      "end": "2021-01-01T00:00:00.000",
+      "start": "2020-01-01T00:00:00.000"
+    },
+    "train": {
+      "end": "2019-01-01T00:00:00.000",
+      "start": "2018-01-01T00:00:00.000"
+    }
+  },
+  "split_description": "Fixed chronological boundaries by decision date: train 2018-01-01 through 2018-12-31; eval 2019-01-01 through 2019-12-31; holdout 2020-01-01 through 2020-12-31. Drop decision dates outside these windows. No embargo: each OFT code appears once and the follow-up inspection is used only to compute the label, never as an input row."
+}

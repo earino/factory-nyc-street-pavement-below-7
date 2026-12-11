@@ -1,0 +1,349 @@
+{
+  "schema": "factory-1",
+  "dataset": "nyc-street-pavement-below-7",
+  "version": "v-edf40adf831d1692",
+  "artifact_version": "2ff0798ac70f99443d730cc583c04f24ffc71fe24b165f35d2dfec8223bb1e89",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "sha256": "7066da26f26bbb33e8940223d5ce93fbee3ba4dcbb3a8b986e18dd730b78b9a8",
+      "bytes": 702,
+      "asset_name": "LICENSE-EVIDENCE.json"
+    },
+    "LICENSE.md": {
+      "sha256": "3ee350c57222e558042a0f66ffbed4c44b20523f8146b87ff63b8da0fa806f86",
+      "bytes": 1012,
+      "asset_name": "LICENSE.md"
+    },
+    "README.md": {
+      "sha256": "77adb1e3f452e30e473f61e7ecc8e4f2775fbc3111d6fc4d8e64e92be3d3fe85",
+      "bytes": 5065,
+      "asset_name": "README.md"
+    },
+    "SOURCES.json": {
+      "sha256": "dbccf62fcefcfcb175ceb00efbd635149eb270a1a0dec61e608e78154cadfb7f",
+      "bytes": 930,
+      "asset_name": "SOURCES.json"
+    },
+    "evaluation.json": {
+      "sha256": "d25645a6f482d1e204759c66ead3fd7a1ff8d390c3c5a41ab287c7a98eb3dd04",
+      "bytes": 1383,
+      "asset_name": "evaluation.json"
+    },
+    "extract/meta.json": {
+      "sha256": "4989c6acfac40d5f0338c64b736be4cd60595453a56cef0c1990b94b1d587d80",
+      "bytes": 1357,
+      "asset_name": "extract__meta.json"
+    },
+    "extract/private/holdout.csv": {
+      "sha256": "e0075a2ef3293f01414c3f84dc9cf89d89bcc9eb18eae5a1b7962f4d94864c44",
+      "bytes": 226298,
+      "asset_name": "extract__private__holdout.csv"
+    },
+    "extract/public/eval.csv": {
+      "sha256": "ac4654e4832c9e5a67d1d49a04f4d7f2ca385ddb069c1b183f71f54620587e36",
+      "bytes": 275262,
+      "asset_name": "extract__public__eval.csv"
+    },
+    "extract/public/train.csv": {
+      "sha256": "66b6f818c0a9e63f63d15cf19a64b21c771177b984da4c1fb2b25ee15385d5e0",
+      "bytes": 1039488,
+      "asset_name": "extract__public__train.csv"
+    },
+    "extract/quality.json": {
+      "sha256": "0c18c1793ccd054e4c85e1ec07df08f27ab6761eb566f4a9f818ce4d1f562604",
+      "bytes": 14930,
+      "asset_name": "extract__quality.json"
+    },
+    "get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "get_dataset.py"
+    },
+    "qualification.json": {
+      "sha256": "d8bc4ebd27e5bb97d44db14ed7876cb1ce856e0a4455322f0447a5164eb3e632",
+      "bytes": 16909,
+      "asset_name": "qualification.json"
+    },
+    "reproduction/LICENSE-CC0-1.0.txt": {
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499",
+      "bytes": 7048,
+      "asset_name": "reproduction__LICENSE-CC0-1.0.txt"
+    },
+    "reproduction/LICENSE-MIT.txt": {
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c",
+      "bytes": 1124,
+      "asset_name": "reproduction__LICENSE-MIT.txt"
+    },
+    "reproduction/artifact_scrub.py": {
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68",
+      "bytes": 11369,
+      "asset_name": "reproduction__artifact_scrub.py"
+    },
+    "reproduction/build.py": {
+      "sha256": "08ba36e04adaece1ba5b53b2e6699cc7b43e07dd92026bd4d6690f51ff529b05",
+      "bytes": 29580,
+      "asset_name": "reproduction__build.py"
+    },
+    "reproduction/construction.json": {
+      "sha256": "884e7e35fec82b4083ff076bb4728e7b7a4ae17e8a7b0fd1a51445f609ee4d26",
+      "bytes": 16404,
+      "asset_name": "reproduction__construction.json"
+    },
+    "reproduction/dataset_package.py": {
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327",
+      "bytes": 7927,
+      "asset_name": "reproduction__dataset_package.py"
+    },
+    "reproduction/dataset_run.py": {
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57",
+      "bytes": 12381,
+      "asset_name": "reproduction__dataset_run.py"
+    },
+    "reproduction/get_dataset.py": {
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48",
+      "bytes": 3680,
+      "asset_name": "reproduction__get_dataset.py"
+    },
+    "reproduction/leakage_battery.py": {
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3",
+      "bytes": 17379,
+      "asset_name": "reproduction__leakage_battery.py"
+    },
+    "reproduction/provenance.json": {
+      "sha256": "9e815fd1f76bfdd5f7504a2d93682ed7b5bba7840fc3e65d8c9b0817139c4ee0",
+      "bytes": 573,
+      "asset_name": "reproduction__provenance.json"
+    },
+    "reproduction/qualify_dataset.py": {
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b",
+      "bytes": 66067,
+      "asset_name": "reproduction__qualify_dataset.py"
+    },
+    "reproduction/recovery_recipes.py": {
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e",
+      "bytes": 17609,
+      "asset_name": "reproduction__recovery_recipes.py"
+    },
+    "reproduction/requirements.txt": {
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0",
+      "bytes": 160,
+      "asset_name": "reproduction__requirements.txt"
+    },
+    "reproduction/source.json": {
+      "sha256": "27d38e2fc5c02a9101d9060850deef941b7fdca46f90c20462a892c577ff1dc0",
+      "bytes": 11597,
+      "asset_name": "reproduction__source.json"
+    },
+    "reproduction/source_io.py": {
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3",
+      "bytes": 5607,
+      "asset_name": "reproduction__source_io.py"
+    },
+    "reproduction/train.py": {
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8",
+      "bytes": 2500,
+      "asset_name": "reproduction__train.py"
+    },
+    "reproduction/validate.py": {
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b",
+      "bytes": 1277,
+      "asset_name": "reproduction__validate.py"
+    },
+    "reproduction/validate.sh": {
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d",
+      "bytes": 482,
+      "asset_name": "reproduction__validate.sh"
+    },
+    "source-checks.json": {
+      "sha256": "39846d333e4c85a28241c50f03ff4468bc0343da251a5386c8418c9cf856f3cb",
+      "bytes": 8862,
+      "asset_name": "source-checks.json"
+    },
+    "source-snapshot.tar.gz": {
+      "sha256": "75d64837239ee819d0187cb8084a914f3ba40f8d33d99bba2f732d4951516864",
+      "bytes": 11996741,
+      "asset_name": "source-snapshot.tar.gz"
+    },
+    "verify_dataset.py": {
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834",
+      "bytes": 1276,
+      "asset_name": "verify_dataset.py"
+    }
+  },
+  "source": {
+    "attribution": "Street Pavement Ratings, New York City Department of Transportation, NYC Open Data",
+    "citation": "",
+    "documentation_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+    "license": "NYC Open Data Terms of Use / NYC Administrative Code \u00a7 23-502(d) \u2014 no registration, licence, or use restrictions",
+    "publisher": "New York City Department of Transportation (NYC DOT), published on NYC Open Data",
+    "redistribution": true,
+    "terms_excerpt": "Such public data sets shall be made available without any registration requirement, license requirement or restrictions on their use",
+    "terms_url": "https://cityofnewyork.github.io/opendatatsm/LocalLaw11of2012.html",
+    "urls": [
+      "https://data.cityofnewyork.us/api/v3/views/6yyb-pb25/export.csv?accessType=DOWNLOAD"
+    ]
+  },
+  "task": {
+    "decision_user": "NYC DOT pavement-management engineer or capital-planning analyst deciding which good-rated street segments to inspect or treat preventively.",
+    "features": [
+      {
+        "availability": "SystemRating recorded at the decision inspection.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "SystemRating at the decision inspection; eligible values are 8.00 to 10.00.",
+        "name": "first_rating"
+      },
+      {
+        "availability": "Static borough attribute recorded on the decision inspection record; shipped as a documented integer borough code so the frozen numeric evaluation harness can consume it.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code for the New York City borough of the street segment: 1 Bronx, 2 Brooklyn, 3 Manhattan, 4 Queens, 5 Staten Island; empty when the source value is missing. The code is a lossless representation of the publisher borough name.",
+        "name": "boroughname"
+      },
+      {
+        "availability": "Current snapshot provides a segment length field or LineString geometry; geometry-to-feet conversion is assumed when the length field is absent.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Length of the street block in feet, taken from a source segment length field when present or from LocationGeometry.STLength; may be missing.",
+        "name": "segment_length_ft"
+      },
+      {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer road-class code.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code for the road classification: 1 Main, 2 Service, 3 OverPass, 4 UnderPass; empty when the source value is missing.",
+        "name": "road_type"
+      },
+      {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer code mapped from the sorted distinct direction strings of the constructed cohort.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Integer code assigned to the compass direction of the street segment from the sorted distinct direction strings observed in the constructed cohort; empty when the source value is missing.",
+        "name": "direction"
+      },
+      {
+        "availability": "Static flag present but often null; missing values are preserved as empty, never as zero.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Flag that the OFT location has multiple road-type or direction combinations; normalized to 1 or 0 when populated.",
+        "name": "ismultipass"
+      },
+      {
+        "availability": "Derived from the decision inspection date and known at the prediction instant.",
+        "evidence_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "meaning": "Calendar month number 1 to 12 of the decision inspection, computed from the stored decision date.",
+        "name": "decision_month"
+      }
+    ],
+    "outcome_horizon": "First valid follow-up inspection at least 30 days and at most 730 days after the decision inspection.",
+    "population": "OFT street segments with a valid SystemRating between 1.00 and 10.00 at their first valid inspection on or after 2018-01-01, that first rating at least 8.00, no NonRatingReason, and an immediate next valid inspection 30 to 730 days later; one row per OFT code.",
+    "prediction_time": "At the decision inspection date stored as decision_date, before the follow-up inspection.",
+    "question": "Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?",
+    "simple_references": "Persistence (predict no decline below 7.00), majority (predict 0), borough base rates computed only from training labels, and a first-rating-only threshold rule.",
+    "split_policy": "Fixed chronological boundaries by decision date: train 2018-01-01 through 2018-12-31; eval 2019-01-01 through 2019-12-31; holdout 2020-01-01 through 2020-12-31. Drop decision dates outside these windows. No embargo: each OFT code appears once and the follow-up inspection is used only to compute the label, never as an input row.",
+    "target": "1 if the first valid follow-up inspection's SystemRating is below 7.00; otherwise 0.",
+    "usefulness": "Predicts which currently good segments will fall below 7.00 at the next inspection, supporting preventive resurfacing and inspection targeting. The target is an absolute future score, not a copy of the current rating. No causal claim is made."
+  },
+  "rows": {
+    "train": 17756,
+    "eval": 4712,
+    "holdout": 3853
+  },
+  "evaluation_contract": {
+    "access": "isolated_rows",
+    "cross_row_audit": {
+      "auxiliary_files_review": "Only public/train.csv, public/eval.csv, and private/holdout.csv are written; next_date, next_rating, followup_days, rates, persistence scores, and scaffolds are not shipped.",
+      "probes": [],
+      "rationale": "One row per OFT code; chronological fixed splits; identifiers unique across splits; the follow-up inspection is used only to compute the label."
+    },
+    "feature_evidence": {
+      "boroughname": {
+        "availability": "Static borough attribute recorded on the decision inspection record; shipped as a documented integer borough code so the frozen numeric evaluation harness can consume it.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "decision_date": {
+        "availability": "Derived from the decision inspection date and known at the prediction instant; shipped as an integer YYYYMMDD calendar key.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "decision_month": {
+        "availability": "Derived from the decision inspection date and known at the prediction instant.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "direction": {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer code mapped from the sorted distinct direction strings of the constructed cohort.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "first_rating": {
+        "availability": "SystemRating recorded at the decision inspection.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "ismultipass": {
+        "availability": "Static flag present but often null; missing values are preserved as empty, never as zero.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "oftcode": {
+        "availability": "Present on each inspection record and used as the stable segment identifier.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "road_type": {
+        "availability": "Static field present but null for most source rows; missing values stay empty; shipped as a documented integer road-class code.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "verified"
+      },
+      "segment_length_ft": {
+        "availability": "Current snapshot provides a segment length field or LineString geometry; geometry-to-feet conversion is assumed when the length field is absent.",
+        "source": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+        "status": "assumed"
+      }
+    },
+    "limitations": [
+      "Current-vintage snapshot; historical inspection rows may have been revised or removed.",
+      "No full-row availability ledger or publication timestamp is available; training_label_timing is unverified and event-time availability is not proven.",
+      "The first inspection on or after 2018-01-01 is a publication-window choice, not proof of the agency original first inspection.",
+      "Road_Type and Direction are null for most source rows; missing values are preserved as empty, not zero.",
+      "Segment length may be derived from geometry; unit conversion to feet is assumed when the source length column is absent.",
+      "The immediate next valid inspection must be 30 to 730 days later; segments without such a follow-up are excluded, not labeled negative. This can select for inspection cycles.",
+      "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated.",
+      "SystemRating is an inspector-assigned composite; a decline below 7.00 may reflect measurement error, segment redefinition, or changed rating practice.",
+      "Categorical attributes are shipped as documented integer codes and the decision date as an integer YYYYMMDD key so that no text-typed column reaches the frozen numeric model baseline; the encoding is lossless and missing values stay empty.",
+      "No causal claim; the dataset covers only NYC DOT-assessed street segments.",
+      "The 7.00 target and 8.00 eligibility thresholds are frozen task definitions, not thresholds selected on eval or holdout."
+    ],
+    "selection": {
+      "evidence": "Decision row is the first valid inspection on or after 2018-01-01. Eligibility requires an immediate next valid inspection 30 to 730 days later; this is a selection condition, not an outcome-derived feature. The follow-up rating is used only for the label.",
+      "kind": "prediction_time"
+    },
+    "training_label_timing": "unverified",
+    "use": "retrospective_research",
+    "vintage": {
+      "evidence": "Socrata CSV export retrieved at build time; current-vintage snapshot.",
+      "kind": "current_snapshot"
+    }
+  },
+  "limitations": [
+    "Current-vintage snapshot: historical inspection rows may have been revised or removed, and the first inspection after 2018-01-01 is a publication-window choice, not proof of the agency's original first inspection or historical operational availability.",
+    "Road_Type and Direction are null for 485,734 of 531,382 rows; they are weak descriptors and require explicit missing indicators.",
+    "SystemRating is an inspector-assigned composite on a 1-10 scale; a decline below 7.00 can reflect measurement error, segment redefinition, or changed rating practice rather than physical deterioration.",
+    "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated, so independence is approximate.",
+    "The follow-up is the first valid inspection 30-730 days later; the interval varies by segment and may select for inspection cycles, and segments without such a follow-up are excluded rather than treated as negatives.",
+    "The dataset covers only street segments assessed by NYC DOT, not all New York City streets; no causal claim is made.",
+    "NYC Open Data does not require attribution and the city retains ownership; the upstream data are not CC0, and any CC0 dedication applies only to this task's derived contribution.",
+    "Current-vintage snapshot; historical inspection rows may have been revised or removed.",
+    "No full-row availability ledger or publication timestamp is available; training_label_timing is unverified and event-time availability is not proven.",
+    "The first inspection on or after 2018-01-01 is a publication-window choice, not proof of the agency original first inspection.",
+    "Road_Type and Direction are null for most source rows; missing values are preserved as empty, not zero.",
+    "Segment length may be derived from geometry; unit conversion to feet is assumed when the source length column is absent.",
+    "The immediate next valid inspection must be 30 to 730 days later; segments without such a follow-up are excluded, not labeled negative. This can select for inspection cycles.",
+    "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated.",
+    "SystemRating is an inspector-assigned composite; a decline below 7.00 may reflect measurement error, segment redefinition, or changed rating practice.",
+    "Categorical attributes are shipped as documented integer codes and the decision date as an integer YYYYMMDD key so that no text-typed column reaches the frozen numeric model baseline; the encoding is lossless and missing values stay empty.",
+    "No causal claim; the dataset covers only NYC DOT-assessed street segments.",
+    "The 7.00 target and 8.00 eligibility thresholds are frozen task definitions, not thresholds selected on eval or holdout.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "qualification": {
+    "gate_version": "1.6.1",
+    "ok": true
+  }
+}

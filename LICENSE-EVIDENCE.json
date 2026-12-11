@@ -1,0 +1,11 @@
+{
+  "ok": true,
+  "terms_url": "https://cityofnewyork.github.io/opendatatsm/LocalLaw11of2012.html",
+  "terms_sha256": "bf5cd36fc3c55fa13a54cd52305e282f761e13f3623ec5bb709d9d078563b8e7",
+  "documentation_url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25",
+  "documentation_sha256": "f9187371b64f6eca21f684411876d2eec73d982712f224c33c001671465dba7f",
+  "quoted_excerpt": "Such public data sets shall be made available without any registration requirement, license requirement or restrictions on their use",
+  "excerpt_found": true,
+  "excerpt_match": "contiguous",
+  "scope": "Captured publisher bytes and quote presence; semantic applicability reviewed separately"
+}
