@@ -15,6 +15,14 @@ configs:
     path: extract/private/holdout.csv
 ---
 
+<!-- dataset-factory:links -->
+**Dataset Factory · v-edf40adf831d1692**
+
+[Dataset website](https://earino.github.io/factory-nyc-street-pavement-below-7/versions/v-edf40adf831d1692/) · [GitHub release](https://github.com/earino/factory-nyc-street-pavement-below-7/releases/tag/v-edf40adf831d1692) · [Hugging Face](https://huggingface.co/datasets/earino/factory-nyc-street-pavement-below-7/tree/v-edf40adf831d1692) · [Catalogue](https://earino.github.io/dataset-factory-site/)
+
+Artifact: 2ff0798ac70f99443d730cc583c04f24ffc71fe24b165f35d2dfec8223bb1e89
+<!-- /dataset-factory:links -->
+
 # Below-7 pavement-rating deterioration on New York City street segments at the next inspection
 
 Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?

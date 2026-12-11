@@ -1,0 +1,316 @@
+{
+  "artifact_version": "2ff0798ac70f99443d730cc583c04f24ffc71fe24b165f35d2dfec8223bb1e89",
+  "assets": {
+    "LICENSE-EVIDENCE.json": {
+      "bytes": 702,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/LICENSE-EVIDENCE.json",
+      "hf_path": "LICENSE-EVIDENCE.json",
+      "sha256": "7066da26f26bbb33e8940223d5ce93fbee3ba4dcbb3a8b986e18dd730b78b9a8"
+    },
+    "LICENSE.md": {
+      "bytes": 1012,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/LICENSE.md",
+      "hf_path": "LICENSE.md",
+      "sha256": "3ee350c57222e558042a0f66ffbed4c44b20523f8146b87ff63b8da0fa806f86"
+    },
+    "README.md": {
+      "bytes": 5065,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/README.md",
+      "hf_path": "README.md",
+      "sha256": "77adb1e3f452e30e473f61e7ecc8e4f2775fbc3111d6fc4d8e64e92be3d3fe85"
+    },
+    "SOURCES.json": {
+      "bytes": 930,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/SOURCES.json",
+      "hf_path": "SOURCES.json",
+      "sha256": "dbccf62fcefcfcb175ceb00efbd635149eb270a1a0dec61e608e78154cadfb7f"
+    },
+    "evaluation.json": {
+      "bytes": 1383,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/evaluation.json",
+      "hf_path": "evaluation.json",
+      "sha256": "d25645a6f482d1e204759c66ead3fd7a1ff8d390c3c5a41ab287c7a98eb3dd04"
+    },
+    "extract__meta.json": {
+      "bytes": 1357,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/extract__meta.json",
+      "hf_path": "extract/meta.json",
+      "sha256": "4989c6acfac40d5f0338c64b736be4cd60595453a56cef0c1990b94b1d587d80"
+    },
+    "extract__private__holdout.csv": {
+      "bytes": 226298,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/extract__private__holdout.csv",
+      "hf_path": "extract/private/holdout.csv",
+      "sha256": "e0075a2ef3293f01414c3f84dc9cf89d89bcc9eb18eae5a1b7962f4d94864c44"
+    },
+    "extract__public__eval.csv": {
+      "bytes": 275262,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/extract__public__eval.csv",
+      "hf_path": "extract/public/eval.csv",
+      "sha256": "ac4654e4832c9e5a67d1d49a04f4d7f2ca385ddb069c1b183f71f54620587e36"
+    },
+    "extract__public__train.csv": {
+      "bytes": 1039488,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/extract__public__train.csv",
+      "hf_path": "extract/public/train.csv",
+      "sha256": "66b6f818c0a9e63f63d15cf19a64b21c771177b984da4c1fb2b25ee15385d5e0"
+    },
+    "extract__quality.json": {
+      "bytes": 14930,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/extract__quality.json",
+      "hf_path": "extract/quality.json",
+      "sha256": "0c18c1793ccd054e4c85e1ec07df08f27ab6761eb566f4a9f818ce4d1f562604"
+    },
+    "get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/get_dataset.py",
+      "hf_path": "get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "qualification.json": {
+      "bytes": 16909,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/qualification.json",
+      "hf_path": "qualification.json",
+      "sha256": "d8bc4ebd27e5bb97d44db14ed7876cb1ce856e0a4455322f0447a5164eb3e632"
+    },
+    "reproduction__LICENSE-CC0-1.0.txt": {
+      "bytes": 7048,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__LICENSE-CC0-1.0.txt",
+      "hf_path": "reproduction/LICENSE-CC0-1.0.txt",
+      "sha256": "a2010f343487d3f7618affe54f789f5487602331c0a8d03f49e9a7c547cf0499"
+    },
+    "reproduction__LICENSE-MIT.txt": {
+      "bytes": 1124,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__LICENSE-MIT.txt",
+      "hf_path": "reproduction/LICENSE-MIT.txt",
+      "sha256": "56b932ff064e5da113ae10175c8546325f64f26e1ece71683ffcbf8b2304fe1c"
+    },
+    "reproduction__artifact_scrub.py": {
+      "bytes": 11369,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__artifact_scrub.py",
+      "hf_path": "reproduction/artifact_scrub.py",
+      "sha256": "8c663253e691a7b8751f9c853b40a3752a833360caafb1ea8e8f534e64af4b68"
+    },
+    "reproduction__build.py": {
+      "bytes": 29580,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__build.py",
+      "hf_path": "reproduction/build.py",
+      "sha256": "08ba36e04adaece1ba5b53b2e6699cc7b43e07dd92026bd4d6690f51ff529b05"
+    },
+    "reproduction__construction.json": {
+      "bytes": 16404,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__construction.json",
+      "hf_path": "reproduction/construction.json",
+      "sha256": "884e7e35fec82b4083ff076bb4728e7b7a4ae17e8a7b0fd1a51445f609ee4d26"
+    },
+    "reproduction__dataset_package.py": {
+      "bytes": 7927,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__dataset_package.py",
+      "hf_path": "reproduction/dataset_package.py",
+      "sha256": "c2364defe58dcc99322be59a1bb04894ce00e823ce37afeb37bc31012f744327"
+    },
+    "reproduction__dataset_run.py": {
+      "bytes": 12381,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__dataset_run.py",
+      "hf_path": "reproduction/dataset_run.py",
+      "sha256": "8085fae14d6e93b852e692e18c1ef72113a3601f48f78901b6d1ae6db278de57"
+    },
+    "reproduction__get_dataset.py": {
+      "bytes": 3680,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__get_dataset.py",
+      "hf_path": "reproduction/get_dataset.py",
+      "sha256": "fad89222d50f9d9709225c34909be74c591df409c08b8b5951eba9d3cadfdd48"
+    },
+    "reproduction__leakage_battery.py": {
+      "bytes": 17379,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__leakage_battery.py",
+      "hf_path": "reproduction/leakage_battery.py",
+      "sha256": "adbf7ee0aca0012b78cc1f1e4aeb968a23717cae30f66a02e080215e75f830e3"
+    },
+    "reproduction__provenance.json": {
+      "bytes": 573,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__provenance.json",
+      "hf_path": "reproduction/provenance.json",
+      "sha256": "9e815fd1f76bfdd5f7504a2d93682ed7b5bba7840fc3e65d8c9b0817139c4ee0"
+    },
+    "reproduction__qualify_dataset.py": {
+      "bytes": 66067,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__qualify_dataset.py",
+      "hf_path": "reproduction/qualify_dataset.py",
+      "sha256": "bff6d43d0904182e2612c32bab702e41addbf389904a236c209e78be39e37a6b"
+    },
+    "reproduction__recovery_recipes.py": {
+      "bytes": 17609,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__recovery_recipes.py",
+      "hf_path": "reproduction/recovery_recipes.py",
+      "sha256": "f64c542fcda232169c95ace17421b45275194b934938c0ea4c9b68e6f844ad0e"
+    },
+    "reproduction__requirements.txt": {
+      "bytes": 160,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__requirements.txt",
+      "hf_path": "reproduction/requirements.txt",
+      "sha256": "5c72f3268174d20364624f76680e189c408a05dba2e7b8cfe12d077b3865e7f0"
+    },
+    "reproduction__source.json": {
+      "bytes": 11597,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__source.json",
+      "hf_path": "reproduction/source.json",
+      "sha256": "27d38e2fc5c02a9101d9060850deef941b7fdca46f90c20462a892c577ff1dc0"
+    },
+    "reproduction__source_io.py": {
+      "bytes": 5607,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__source_io.py",
+      "hf_path": "reproduction/source_io.py",
+      "sha256": "0c60eed4968cd342148efbaac7e4fa98f00708d8e6c14c0929928687b9af1ea3"
+    },
+    "reproduction__train.py": {
+      "bytes": 2500,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__train.py",
+      "hf_path": "reproduction/train.py",
+      "sha256": "a3c6bcf13735bc85c52129ded68f839090dffdc266ebc3810dc61b2e6ea5e7e8"
+    },
+    "reproduction__validate.py": {
+      "bytes": 1277,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__validate.py",
+      "hf_path": "reproduction/validate.py",
+      "sha256": "b597e7f84fed614e64b4a86fbecbd6ec0145916a24d0d221a796586976418e7b"
+    },
+    "reproduction__validate.sh": {
+      "bytes": 482,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/reproduction__validate.sh",
+      "hf_path": "reproduction/validate.sh",
+      "sha256": "3f06ca48f11c2e05d331b4d8394284925de660c1d4b086d2f8243959e83b7e6d"
+    },
+    "source-checks.json": {
+      "bytes": 8862,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/source-checks.json",
+      "hf_path": "source-checks.json",
+      "sha256": "39846d333e4c85a28241c50f03ff4468bc0343da251a5386c8418c9cf856f3cb"
+    },
+    "source-snapshot.tar.gz": {
+      "bytes": 11996741,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/source-snapshot.tar.gz",
+      "hf_path": "source-snapshot.tar.gz",
+      "sha256": "75d64837239ee819d0187cb8084a914f3ba40f8d33d99bba2f732d4951516864"
+    },
+    "verify_dataset.py": {
+      "bytes": 1276,
+      "download": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/download/v-edf40adf831d1692/verify_dataset.py",
+      "hf_path": "verify_dataset.py",
+      "sha256": "f4a4bb7f565cdbd075c520621f881876b491eaed91a5e6e70afb31e4753f9834"
+    }
+  },
+  "baseline": {
+    "metrics": {
+      "Validation calendar_identity auc": 0.5,
+      "Validation calendar_identity brier": 0.09794532600366161,
+      "Validation full_model auc": 0.7312461910101395,
+      "Validation full_model brier": 0.09270276877242724,
+      "Validation majority_prior auc": 0.5,
+      "Validation majority_prior brier": 0.09794532600366161
+    },
+    "scope": "Existing unmodified runner baseline on public validation only; no holdout scoring"
+  },
+  "configs": [],
+  "dataset": "nyc-street-pavement-below-7",
+  "documents": [
+    [
+      "README.md",
+      "Loading and reproduction"
+    ],
+    [
+      "evaluation.json",
+      "Measured baseline"
+    ],
+    [
+      "LICENSE.md",
+      "Licence and attribution"
+    ]
+  ],
+  "domain": "New York City Department of Transportation (NYC DOT), published on NYC Open Data",
+  "evaluation_use": "retrospective_research",
+  "github_repository": "earino/factory-nyc-street-pavement-below-7",
+  "hf_repository": "earino/factory-nyc-street-pavement-below-7",
+  "licenses": {
+    "attribution": "Street Pavement Ratings, New York City Department of Transportation, NYC Open Data",
+    "citation": "",
+    "code": "MIT",
+    "compilation_scope": "Our additional compilation rights only; upstream terms remain in force.",
+    "data_compilation": "CC0-1.0",
+    "source_data": "NYC Open Data Terms of Use / NYC Administrative Code § 23-502(d) — no registration, licence, or use restrictions"
+  },
+  "limitations": [
+    "Current-vintage snapshot: historical inspection rows may have been revised or removed, and the first inspection after 2018-01-01 is a publication-window choice, not proof of the agency's original first inspection or historical operational availability.",
+    "Road_Type and Direction are null for 485,734 of 531,382 rows; they are weak descriptors and require explicit missing indicators.",
+    "SystemRating is an inspector-assigned composite on a 1-10 scale; a decline below 7.00 can reflect measurement error, segment redefinition, or changed rating practice rather than physical deterioration.",
+    "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated, so independence is approximate.",
+    "The follow-up is the first valid inspection 30-730 days later; the interval varies by segment and may select for inspection cycles, and segments without such a follow-up are excluded rather than treated as negatives.",
+    "The dataset covers only street segments assessed by NYC DOT, not all New York City streets; no causal claim is made.",
+    "NYC Open Data does not require attribution and the city retains ownership; the upstream data are not CC0, and any CC0 dedication applies only to this task's derived contribution.",
+    "Current-vintage snapshot; historical inspection rows may have been revised or removed.",
+    "No full-row availability ledger or publication timestamp is available; training_label_timing is unverified and event-time availability is not proven.",
+    "The first inspection on or after 2018-01-01 is a publication-window choice, not proof of the agency original first inspection.",
+    "Road_Type and Direction are null for most source rows; missing values are preserved as empty, not zero.",
+    "Segment length may be derived from geometry; unit conversion to feet is assumed when the source length column is absent.",
+    "The immediate next valid inspection must be 30 to 730 days later; segments without such a follow-up are excluded, not labeled negative. This can select for inspection cycles.",
+    "Only exact OFT code matches are used; street-network updates that change OFT codes drop segments, and adjacent segments are spatially correlated.",
+    "SystemRating is an inspector-assigned composite; a decline below 7.00 may reflect measurement error, segment redefinition, or changed rating practice.",
+    "Categorical attributes are shipped as documented integer codes and the decision date as an integer YYYYMMDD key so that no text-typed column reaches the frozen numeric model baseline; the encoding is lossless and missing values stay empty.",
+    "No causal claim; the dataset covers only NYC DOT-assessed street segments.",
+    "The 7.00 target and 8.00 eligibility thresholds are frozen task definitions, not thresholds selected on eval or holdout.",
+    "No uncertainty interval; observed differences do not establish universal headroom"
+  ],
+  "post": {
+    "paragraphs": [
+      "Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?",
+      "Population: OFT street segments with a valid SystemRating between 1.00 and 10.00 at their first valid inspection on or after 2018-01-01, that first rating at least 8.00, no NonRatingReason, and an immediate next valid inspection 30 to 730 days later; one row per OFT code.",
+      "Target: 1 if the first valid follow-up inspection's SystemRating is below 7.00; otherwise 0.",
+      "Prediction time: At the decision inspection date stored as decision_date, before the follow-up inspection.",
+      "Splits: Fixed chronological boundaries by decision date: train 2018-01-01 through 2018-12-31; eval 2019-01-01 through 2019-12-31; holdout 2020-01-01 through 2020-12-31. Drop decision dates outside these windows. No embargo: each OFT code appears once and the follow-up inspection is used only to compute the label, never as an input row.",
+      "Outcome horizon: First valid follow-up inspection at least 30 days and at most 730 days after the decision inspection.",
+      "Inputs: first_rating: SystemRating at the decision inspection; eligible values are 8.00 to 10.00.; boroughname: Integer code for the New York City borough of the street segment: 1 Bronx, 2 Brooklyn, 3 Manhattan, 4 Queens, 5 Staten Island; empty when the source value is missing. The code is a lossless representation of the publisher borough name.; segment_length_ft: Length of the street block in feet, taken from a source segment length field when present or from LocationGeometry.STLength; may be missing.; road_type: Integer code for the road classification: 1 Main, 2 Service, 3 OverPass, 4 UnderPass; empty when the source value is missing.; direction: Integer code assigned to the compass direction of the street segment from the sorted distinct direction strings observed in the constructed cohort; empty when the source value is missing.; ismultipass: Flag that the OFT location has multiple road-type or direction combinations; normalized to 1 or 0 when populated.; decision_month: Calendar month number 1 to 12 of the decision inspection, computed from the stored decision date."
+    ],
+    "title": "Nyc Street Pavement Below 7"
+  },
+  "publication_commits": {
+    "github": "01eb47553549486d7f2b163819e0b861dd4a122f",
+    "huggingface": "d35ced96133c03f55fa8a5b7bb7f1f75d32a6bb9"
+  },
+  "qualification": {
+    "gate_version": "1.6.1",
+    "result": "PASSED"
+  },
+  "record_sha256": "6393b45cef8d48d59f5e81695880965dbe6b7ba5d478f0479b5a9fc89ec4acb0",
+  "release_date": "2026-12-11",
+  "release_schema": "factory-1",
+  "release_tag": "v-edf40adf831d1692",
+  "schema_version": 1,
+  "site_revision": 1,
+  "source": {
+    "name": "New York City Department of Transportation (NYC DOT), published on NYC Open Data",
+    "url": "https://data.cityofnewyork.us/Transportation/Street-Pavement-Ratings/6yyb-pb25"
+  },
+  "splits": {
+    "eval": {
+      "rows": 4712
+    },
+    "holdout": {
+      "rows": 3853
+    },
+    "train": {
+      "rows": 17756
+    }
+  },
+  "summary": "Will this good-rated New York City street segment fall below 7.00 on the 1-10 pavement rating at its next inspection?",
+  "task_type": "binary-classification",
+  "title": "Nyc Street Pavement Below 7",
+  "urls": {
+    "catalog": "https://earino.github.io/dataset-factory-site/",
+    "github": "https://github.com/earino/factory-nyc-street-pavement-below-7",
+    "github_release": "https://github.com/earino/factory-nyc-street-pavement-below-7/releases/tag/v-edf40adf831d1692",
+    "huggingface": "https://huggingface.co/datasets/earino/factory-nyc-street-pavement-below-7",
+    "huggingface_version": "https://huggingface.co/datasets/earino/factory-nyc-street-pavement-below-7/tree/v-edf40adf831d1692",
+    "version": "https://earino.github.io/factory-nyc-street-pavement-below-7/versions/v-edf40adf831d1692/",
+    "website": "https://earino.github.io/factory-nyc-street-pavement-below-7/"
+  }
+}
